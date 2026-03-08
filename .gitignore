@@ -1,0 +1,24 @@
+# Laragon / PHP
+*.log
+*.cache
+
+# Thư mục tạm
+/tmp/
+/temp/
+
+# File cấu hình nhạy cảm (nếu có)
+# config/database.php  ← Bỏ comment nếu muốn ẩn thông tin DB
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (nếu có)
+node_modules/
